@@ -1,0 +1,6 @@
+PyQt6>=6.5.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+tencentcloud-sdk-python-tmt>=3.0.0
+mss>=9.0.0
+pyinstaller>=6.0.0

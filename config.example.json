@@ -1,0 +1,19 @@
+{
+  "hotkey": "F3",
+  "hotkey_modifiers": [],
+  "fallback_hotkeys": ["F4", "F2", "F8"],
+  "mode": "ocr",
+  "border_color": "#9ca3af",
+  "target_lang": "zh",
+  "ocr_lang": "eng+chi_sim",
+  "ocr_engine": "tesseract",
+  "tencent_accounts": [],
+  "tencent_ocr_keys": [],
+  "tesseract_path": "",
+  "tencent_secret_id": "",
+  "tencent_secret_key": "",
+  "tencent_region": "ap-guangzhou",
+  "auto_copy_translation": false,
+  "auto_start": false,
+  "preprocess_ocr": true
+}
